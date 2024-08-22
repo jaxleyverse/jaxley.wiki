@@ -1,1 +1,1 @@
-Welcome to the jaxley wiki!
+Welcome to the `Jaxley` wiki!
