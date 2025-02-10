@@ -34,4 +34,4 @@ You need access to the `Jaxley` PyPi account for doing this (talk to the maintai
 ## Update the documentation to the new version
 
 - The mkdocs docs available at [jaxleyverse.github.io/jaxley/](http://jaxleyverse.github.io/jaxley/dev/) are built automatically. You do not have to do anything. We will remove those docs in the future (they are only there because they are linked in the paper).
-- You have to build the readthedocs docs manually. In particular, on the readthedocs website create a new version and build it.
+- Similarly, readthedocs docs should build automatically. Ideally double-check though.
