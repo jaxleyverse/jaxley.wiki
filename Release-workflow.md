@@ -1,16 +1,14 @@
 ## Decide what will be the upcoming version number
 
 * `Jaxley` currently uses the [Semver 2.0.0](https://semver.org/) convention.
-* Edit the version number in the tuple at `jaxley/jaxley/__version__.py`.
-
+* Edit the version number in the tuple at `jaxley/jaxley/__version__.py` and in the `pyproject.toml`
 
 ## Collect a list of relevant changes
-
-* Edit `CHANGELOG.md`, add a new version number header and report changes below it.
+* If `CHANGELOG.md` does not already list all relevant changes, add a new version number header and report changes below it.
 * Use one line per change, include links to the pull requests that implemented each of the changes.
+
 * **Credit contributors**!
 * If there are new package dependencies or updated version constraints for the existing dependencies, add/modify the corresponding entries in `pyproject.toml`.
-
 
 ## Run tests locally and make sure they pass
 
@@ -23,9 +21,17 @@ pytest tests
 nrnivmodl tests/nrn_mechanisms
 pytest tests -m "additional_neuron_tests"
 ```
+## Make a PR
+* A PR that introduces changes to `__version__.py` automatically gets flagged as a release PR and triggers additional tests. Make sure all tests pass before merging.
+* Merging the PR will:
+  * tag the commit with the version found in `pyproject.toml`
+  * build the binaries
+  * publish to PyPI
+  * Make a release and add the list of changes from `CHANGELOG.md` to the release description.
+* Please check if the release was created successfully and is listed on PyPI.
+* In case for whatever reason, the automatic release fails, open an issue and make the release manually (see below).
 
-## Upload via the command line. 
-
+## Fallback: Upload via the command line. 
 You need access to the `Jaxley` PyPi account for doing this (talk to the maintainers).
 
 - Install `build` and `twine`: `pip install build twine`
@@ -36,7 +42,6 @@ You need access to the `Jaxley` PyPi account for doing this (talk to the maintai
   - `twine upload dist/*`
 
 * on https://github.com/jaxleyverse/jaxley/releases click `edit` on the newly-created tag and copy the relevant contents from `changelog.md` in there.
-
 
 ## Update the documentation to the new version
 
