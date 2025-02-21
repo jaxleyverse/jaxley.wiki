@@ -18,7 +18,7 @@
 ```shell
 pytest tests
 ```
-* In addition, run tests that were marked as `additional_neuron_tests` (these are _not_ run by default). To run these tests:
+* Run tests that are marked as `additional_neuron_tests` (these are _not_ run by default). To run these tests:
 ```shell
 nrnivmodl tests/nrn_mechanisms
 pytest tests -m "additional_neuron_tests"
