@@ -1,4 +1,7 @@
-TLDR; We have an automatic release pipeline, so the only thing you need to do is bump the version in `jaxley/__version__.py`, make a PR and merge it should all tests pass.
+**TLDR**; We have an automatic release pipeline, so the only thing you need to do is bump the version in `jaxley/__version__.py`, make a PR and merge it should all tests pass.
+
+
+***
 
 ## Decide what will be the upcoming version number
 
